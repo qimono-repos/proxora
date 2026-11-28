@@ -1,6 +1,7 @@
 import React,{useEffect,useState} from 'react';
 import {View,Text,StyleSheet,Pressable,Image} from 'react-native';
 import {slides} from './slides/deck';
+import {CampaignSlide,BudgetSlide} from './slides/InvestmentSlides';
 
 // Replace null with require('./assets/play-store-qr.png') only after verifying the actual public listing.
 const qrImage: number | null = null;
@@ -12,8 +13,8 @@ export default function App(){
  return <View style={s.root}>
   <Text style={s.brand}>QIMONO / INVESTOR &amp; CUSTOMER DEMO</Text>
   <Text style={s.title}>{slide.title}</Text>
-  <View style={s.content}><View style={s.sphere}><View style={s.meridian}/><View style={s.equator}/><View style={s.vector}/><View style={s.dot}/></View>
-  <View style={s.lines}>{slide.lines.map(line=><Text key={line} style={s.line}>{line}</Text>)}</View></View>
+  <View style={s.content}>{slide.title==='Two campaigns. One objective.'?<CampaignSlide/>:slide.title==='Six-month pre-seed proposal'?<BudgetSlide/>:<><View style={s.sphere}><View style={s.meridian}/><View style={s.equator}/><View style={s.vector}/><View style={s.dot}/></View>
+  <View style={s.lines}>{slide.lines.map(line=><Text key={line} style={s.line}>{line}</Text>)}</View></>}</View>
   <View style={s.bottom}><View style={s.footer}><Text style={s.cta}>Begin Quantum Assessment</Text><Text style={s.small}>Qiskit · PennyLane · Q# · SpinQit</Text><View style={s.controls}><Pressable focusable accessibilityRole="button" style={s.btn} onPress={()=>{setPlaying(false);setIndex(i=>(i+slides.length-1)%slides.length)}}><Text style={s.small}>Previous</Text></Pressable><Pressable focusable accessibilityRole="button" style={s.btn} onPress={()=>setPlaying(v=>!v)}><Text style={s.small}>{playing?'Pause':'Play'}</Text></Pressable><Pressable focusable accessibilityRole="button" style={s.btn} onPress={()=>{setPlaying(false);setIndex(i=>(i+1)%slides.length)}}><Text style={s.small}>Next</Text></Pressable></View></View>
   <View style={s.qr}>{qrImage!==null?<Image source={qrImage} style={{width:148,height:148}} resizeMode="contain"/>:<Text style={s.pending}>Google Play QR\nPending publication</Text>}</View></View>
  </View>;
