@@ -1,0 +1,13 @@
+{
+  "expo": {
+    "name": "Qimono Assessment",
+    "slug": "qimono-assessment",
+    "version": "0.1.0",
+    "android": {
+      "package": "com.qimono.assessment"
+    },
+    "ios": {
+      "bundleIdentifier": "com.qimono.assessment"
+    }
+  }
+}
