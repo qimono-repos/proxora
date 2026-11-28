@@ -1,0 +1,1 @@
+Place a locally generated, scan-tested play-store-qr.png here after the actual public Google Play listing exists. No fake QR code or marketing landing page. Keep the quiet zone and sufficient contrast; test at TV viewing distance. No external network needed for the slide deck.
