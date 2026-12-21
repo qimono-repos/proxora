@@ -1,5 +1,12 @@
 # AGENTS.md
 
+## Qimono (TM) rules
+
+This repository follows [FUNDAMENTO](https://github.com/qimono-repos/fundamento),
+the policies of Qimono (TM). Read its `AGENTS.md` first.
+If the human says "TS" or "troubleshooting", follow policy P10 at once.
+Project knowledge: [wiki/index.md](wiki/index.md).
+
 ## Project purpose and architecture
 
 PROXORA is a focused next-value predictor. It compares classical linear regression with a variational quantum regression implementation on the same prediction task. Preserve the project's core principles:
@@ -27,7 +34,7 @@ Main components:
 4. For substantial work, briefly state the identified gap and implementation plan, then carry it through to verification.
 5. If a requirement is ambiguous, inspect existing behavior and specifications; choose the smallest consistent interpretation and report unresolved ambiguity rather than silently inventing behavior.
 6. Update documentation when behavior or developer commands change.
-7. Do not commit changes unless explicitly requested.
+7. Commit and push your changes (FUNDAMENTO P4). Exceptions: an explicit instruction not to, or a change that would commit a secret.
 
 ## Python engine
 
